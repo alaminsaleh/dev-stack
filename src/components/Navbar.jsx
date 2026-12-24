@@ -19,7 +19,8 @@ export default function Navbar() {
   }
 
   const linkClass = (label) =>
-    `font-medium hover:text-brand ${active === label ? 'text-brand' : 'text-slate-600'}`
+    `relative py-1 font-semibold tracking-wide transition-colors after:absolute after:bottom-0 after:left-0 after:h-0.5 after:rounded-full after:bg-brand after:transition-all after:duration-300 ${active === label ? 'text-brand after:w-full' : 'text-slate-500 after:w-0 hover:text-ink hover:after:w-full'
+    }`
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-100 bg-white/95 backdrop-blur">
@@ -65,7 +66,7 @@ export default function Navbar() {
         <ul className="space-y-3 border-t border-slate-100 px-4 py-4 lg:hidden">
           {links.map((link) => (
             <li key={link.label}>
-              <a href={link.href} className={`block ${linkClass(link.label)}`} onClick={() => selectLink(link.label)}>
+              <a href={link.href} className={`block w-fit ${linkClass(link.label)}`} onClick={() => selectLink(link.label)}>
                 {link.label}
               </a>
             </li>
