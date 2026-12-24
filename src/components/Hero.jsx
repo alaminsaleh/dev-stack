@@ -2,7 +2,7 @@ import banner from '../assets/banner-stack.png'
 
 export default function Hero() {
   return (
-    <section id="home" className="mx-auto grid max-w-[1248px] items-center gap-8 px-4 py-12 md:grid-cols-2 lg:py-20">
+    <section id="home" className="mx-auto grid max-w-[1248px] items-center gap-8 px-4 py-8 md:grid-cols-2 lg:py-6">
       <div className="text-center md:text-left">
         <h1 className="font-display text-4xl leading-tight font-extrabold tracking-tight lg:text-5xl xl:text-6xl">
           Build Your Ideal
@@ -21,7 +21,7 @@ export default function Hero() {
           </a>
         </div>
       </div>
-      <img src={banner} alt="Layered illustration of a development stack" className="mx-auto w-full max-w-lg" />
+      <img src={banner} alt="Layered illustration of a development stack" className="-my-6 mx-auto w-full max-w-lg lg:-my-12" />
     </section>
   )
 }
